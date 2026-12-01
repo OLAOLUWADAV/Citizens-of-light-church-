@@ -25,8 +25,8 @@ python3 -m http.server 8000
 
 Then visit http://localhost:8000
 
-## Deploy
-
-Static site — host it anywhere. On GitHub, enable **Settings → Pages → Deploy from a branch → `main` / root**, and it goes live at:
+## Live site
 
 https://olaoluwadav.github.io/Citizens-of-light-church-/
+
+Deployed with GitHub Pages from the `main` branch (root folder). Every push to `main` rebuilds the site automatically — no build step, no dependencies.
